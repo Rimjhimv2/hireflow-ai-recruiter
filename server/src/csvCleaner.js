@@ -57,7 +57,7 @@ export function parseCsvRows(csvText) {
 
 const HEADER_ALIASES = {
   name: ['name', 'full name', 'candidate', 'candidate name'],
-  email: ['email', 'e-mail', 'email address', 'mail'],
+  email: ['email', 'e mail', 'e-mail', 'email address', 'mail'],
   phone: ['phone', 'phone number', 'mobile', 'contact', 'tel'],
   jobTitle: ['role', 'job', 'job title', 'position', 'applying for'],
   stage: ['stage', 'current stage', 'status', 'pipeline stage'],
