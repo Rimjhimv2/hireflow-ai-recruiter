@@ -93,3 +93,15 @@ Open `http://localhost:5173` in your browser (Vite proxies `/api/*` to `http://l
 cd server
 npm test
 ```
+
+---
+
+## Deploying as a Live Link (Render Free Tier)
+
+The Express server automatically serves the built React app from `client/dist` in production, so both frontend and backend deploy together under one URL:
+
+1. Push this repo to GitHub.
+2. On [Render](https://render.com), click **New → Blueprint** (uses `render.yaml`) or **New → Web Service** and connect your GitHub repo.
+3. Build Command: `npm run build` | Start Command: `npm start`
+4. Optional Environment Variable: `GEMINI_API_KEY` (if omitted, the app runs using the deterministic grounded local fallback).
+

@@ -464,5 +464,15 @@ export function createApp(db) {
     res.json({ logs });
   });
 
+  // Serve built React frontend in production when client/dist exists
+  const clientDistPath = path.resolve(__dirname, '../../client/dist');
+  if (fs.existsSync(clientDistPath)) {
+    app.use(express.static(clientDistPath));
+    app.get('*', (req, res, next) => {
+      if (req.path.startsWith('/api/')) return next();
+      res.sendFile(path.join(clientDistPath, 'index.html'));
+    });
+  }
+
   return app;
 }
