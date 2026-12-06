@@ -1,0 +1,10 @@
+Candidate Name,E-mail,Phone Number,Role,Current Stage,Notice Period,Earliest Join,Expected Salary,Skills,Notes
+"  priya   SHARMA  ","  PRIYA.SHARMA@GMAIL.COM ","+91 98765-43210","Full Stack Intern","phone screen","immediate","2026-12-10","25k/mo","react, node,  express , sqlite","Strong portfolio project"
+"rahul verma","rahul.verma@outlook.com","9811122233","Backend Engineer","tech round","2 weeks","","14 LPA","Django, Python, PostgreSQL","Available for fast track"
+"ananya   iyer","ananya.iyer@yahoo.com","(982) 001-4455","AI Engineer Intern","new","0 days","12/12/2026","30k/mo","Python, Gemini API, RAG","Built LLM chatbot in hackathon"
+"PRIYA SHARMA","priya.sharma@gmail.com","+919876543210","Full Stack Intern","interview","0","2026-12-10","25k/mo","React, Node.js, SQLite","Duplicate row with updated stage"
+"vikram  mehta ","vikram.mehta@company.in","99887 76655","Backend Engineer","offered","1 month","2027-01-15","18 LPA","Node.js, Express, MongoDB","Waiting on offer sign-off"
+"","missing.name@test.com","9000011111","Full Stack Intern","Applied","15 days","","20k/mo","HTML, CSS","Missing name row"
+"kavita nair","kavita.nair@gmail.com","9123456789","Product Designer","rejected - salary","60 days","","16 LPA","Figma, UI/UX","Budget mismatch"
+"rohan das","invalid-row-no-email","","Full Stack Intern","Applied","30 days","","","","No email provided"
+"  neha   kulkarni","neha.k@devmail.io","+91-97654-32109","AI Engineer Intern","screen","15 days","20/12/2026","28k/mo","Python, Tool Calling, React","Great communication skills"
